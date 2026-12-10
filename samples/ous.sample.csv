@@ -1,0 +1,6 @@
+Name,Path,Description
+Company,"DC=contoso,DC=com",Root OU for all company objects
+Users,"OU=Company,DC=contoso,DC=com",User accounts
+Groups,"OU=Company,DC=contoso,DC=com",Security and distribution groups
+Contacts,"OU=Company,DC=contoso,DC=com",External mail contacts
+Service Accounts,"OU=Company,DC=contoso,DC=com",Service accounts (no interactive logon)

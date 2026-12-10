@@ -1,0 +1,21 @@
+# Original, unpublished scripts (contain real names, domains and passwords) - never commit
+_archive_original/
+
+# Runtime output can contain user data
+reports/
+logs/
+backups/
+certificates/
+*-passwords*.csv
+*.pfx
+*.req
+
+# Only the sample CSV files are published
+*.csv
+!samples/*.sample.csv
+!HyperV-Lab/*.sample.csv
+
+# Editors / OS
+.vscode/
+Thumbs.db
+desktop.ini

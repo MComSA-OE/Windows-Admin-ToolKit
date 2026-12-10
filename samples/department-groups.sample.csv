@@ -1,0 +1,5 @@
+OU,MembersGroup,ManagersGroup
+"OU=Sales,OU=Tel-Aviv,OU=Company,DC=contoso,DC=com",Sales-Members,Sales-Managers
+"OU=Finance,OU=Tel-Aviv,OU=Company,DC=contoso,DC=com",Finance-Members,Finance-Managers
+"OU=Manufacturing,OU=New-York,OU=Company,DC=contoso,DC=com",Manufacturing-Members,Manufacturing-Managers
+"OU=Help-Desk,OU=Tel-Aviv,OU=Company,DC=contoso,DC=com",Help-Desk-Members,

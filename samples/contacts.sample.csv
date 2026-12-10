@@ -1,0 +1,3 @@
+DisplayName,GivenName,Surname,Mail,Path
+Alex Partner,Alex,Partner,alex@partner.example,"OU=Contacts,OU=Company,DC=contoso,DC=com"
+Jordan Vendor,Jordan,Vendor,jordan@vendor.example,"OU=Contacts,OU=Company,DC=contoso,DC=com"

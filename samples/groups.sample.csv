@@ -1,0 +1,5 @@
+Name,Path,Category,Scope,Description
+SG-Service-Accounts,"OU=Groups,OU=Company,DC=contoso,DC=com",Security,Global,Service accounts
+SG-License-Business-Apps,"OU=Groups,OU=Company,DC=contoso,DC=com",Security,Global,Microsoft 365 Business Apps license
+SG-SharePoint-External-Sharing,"OU=Groups,OU=Company,DC=contoso,DC=com",Security,Global,Allowed to share SharePoint content externally
+DL-All-Staff,"OU=Groups,OU=Company,DC=contoso,DC=com",Distribution,Universal,All company users
